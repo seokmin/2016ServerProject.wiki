@@ -1,0 +1,22 @@
+REQ_LOGIN
+{
+  "UserID" : "testId",
+  "PW" : "testPw",
+}
+
+Result Status
+0 : No Error
+10 : Invalid Password
+11 : Create Account Error
+12 : Create Successful
+13 : Get User Error
+
+Pokemon
+0 ~ 4  -> 5종류 포켓몬이 있음. 아이디 만들 때 랜덤 선택해서 저장해서 보내줌.
+
+RES_LOGIN
+{
+  "Result" : 0,
+  "AuthToken" : "asdfas3sdfasf3fsdf",
+  "Pokemon" : 0
+}
