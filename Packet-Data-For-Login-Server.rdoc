@@ -18,5 +18,5 @@ RES_LOGIN
 {
   "Result" : 0,
   "AuthToken" : "asdfas3sdfasf3fsdf",
-  "Pokemon" : 0
+  "Pokemon" : 0,
 }
