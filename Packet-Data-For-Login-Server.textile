@@ -16,7 +16,21 @@ Pokemon
 
 RES_LOGIN
 {
-  "Result" : 0,
-  "AuthToken" : "asdfas3sdfasf3fsdf",
-  "Pokemon" : 0,
+  "Result": 0,
+  "AuthToken": "fExs6b7vrUp53bwZB5qtQ",
+  "Pokemon": 18,
+  "Channels": [
+    {
+      "IP": "127.0.0.1",
+      "MaxNum": 100,
+      "CurNum": 0,
+      "IsOpen": true
+    },
+    {
+      "IP": "127.0.0.2",
+      "MaxNum": 100,
+      "CurNum": 1,
+      "IsOpen": true
+    }
+  ]
 }
