@@ -24,7 +24,7 @@ RES_LOGIN
       "Name": "채널 코코스",
       "Color": "F226DA",
       "IP": "127.0.0.1",
-      "Port": "123",
+      "Port": 123,
       "MaxNum": 100, // 최대 접속자 수
       "CurNum": 0, // 현재 접속자 수
       "IsOpen": true // 필요 없을 것 같다.
