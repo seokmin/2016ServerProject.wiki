@@ -13,7 +13,7 @@ Result Status
 
 Pokemon
 1 ~ 151  -> 151종류 포켓몬이 있음. 아이디 만들 때 랜덤 선택해서 저장해서 보내줌.
-@
+
 RES_LOGIN
 {
   "Result": 0,
@@ -30,4 +30,3 @@ RES_LOGIN
       "IsOpen": true // 필요 없을 것 같다.
     }
 }
-@
